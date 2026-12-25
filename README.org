@@ -1,0 +1,7 @@
+#+TITLE: Calendar of the Armenian Apostolic Church
+
+A collection of daily orders of prayer (*Օրացոյց*) from prominent sees and dioceses of the Armenian Apostolic Church.
+
+The files and the main table of available years are in the [[file:օրացոյց/][օրացոյց]] directory.
+
+See [[file:օրացոյց/CONTRIBUTING.org][CONTRIBUTING.org]] if you would like to help fill in the missing PDFs.
