@@ -40,9 +40,8 @@
 
 * Purpose
 
-To help Dr. Andy Ylitalo and Der Haroutiun Sabounjian with their
-projects digitizing and automating the entire corpus of Armenian
-Church Books.
+Data that can be used for back-testing and verification of models of
+the corpus of Armenian Church Books.
 
 # Note: Der Haroutiun’s mind-blowing, earth-shattering, stupendous
 # work is not yet here cited, per his request. When it finally does go
