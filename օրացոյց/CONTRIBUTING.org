@@ -9,13 +9,15 @@ empty cells in the table in [[file:README.org][README.org]].
 
 Each PDF should be a scan or digital copy of the *Օրացոյց* / daily order
 / calendar for a given year from one of the major sees or
-patriarchates of the Armenian Church. We are missing Jerusalem and
-Athens (each of which operate on slightly different calendars than all
-the others.)
+patriarchates or Dioceses of the Armenian Church. We currently have
+nothing from Jerusalem and Athens (each of which operate on slightly
+different calendars than all the others.)
 
 - Անթիլիաս (See of Cilicia)
 - Էջմիածին (See of Etchmiadzin)
+- Երուսաղէմ (Patriarchate of Jerusalem)
 - Կոստանդնուպոլիս (Patriarchate of Constantinople)
+- Աթէնք (Diocese of Athens)
 - Վէնէտիկ (Mekhitarian Brotherhood of San Lazaro)
 
 * How to contribute
