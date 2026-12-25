@@ -4,9 +4,14 @@ Thank you for helping fill out this collection of daily orders of prayer (*Օր�
 
 * What we need
 
-The main way to contribute is by adding the missing PDFs shown as empty cells in the table in [[file:README.org][README.org]].
+The main way to contribute is by adding the missing PDFs shown as
+empty cells in the table in [[file:README.org][README.org]].
 
-Each PDF should be a scan or digital copy of the *Օրացոյց* / daily order / calendar for a given year from one of the four sees:
+Each PDF should be a scan or digital copy of the *Օրացոյց* / daily order
+/ calendar for a given year from one of the major sees or
+patriarchates of the Armenian Church. We are missing Jerusalem and
+Athens (each of which operate on slightly different calendars than all
+the others.)
 
 - Անթիլիաս (See of Cilicia)
 - Էջմիածին (See of Etchmiadzin)
