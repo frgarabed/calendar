@@ -1,0 +1,36 @@
+#+TITLE: Contributing to the Armenian Church Calendar Collection
+
+Thank you for helping fill out this collection of daily orders of prayer (*Օրացոյց*) from the Armenian Apostolic Church.
+
+* What we need
+
+The main way to contribute is by adding the missing PDFs shown as empty cells in the table in [[file:README.org][README.org]].
+
+Each PDF should be a scan or digital copy of the *Օրացոյց* / daily order / calendar for a given year from one of the four sees:
+
+- Անթիլիաս (See of Cilicia)
+- Էջմիածին (See of Etchmiadzin)
+- Կոստանդնուպոլիս (Patriarchate of Constantinople)
+- Վէնէտիկ (Mekhitarian Brotherhood of San Lazaro)
+
+* How to contribute
+
+1. Fork this repository.
+2. Place the PDF in the correct subdirectory under =օրացոյց/=.
+3. Name the file primarily as =YYYY.pdf= (for example =1995.pdf=).
+   - If the document has a special title, you may append a short descriptor, e.g. =2021 Տօնացանկ.pdf=.
+4. (Optional but appreciated) Update the table in =README.org= so the new file appears as a link.
+5. Open a pull request. In the description, briefly note the year and see, and mention any source or notes about the scan quality.
+
+* Guidelines
+
+- Prefer clear, complete scans. Multi-page PDFs are fine.
+- If you have several years or several sees, feel free to submit them in one pull request.
+- If you are unsure whether a particular document belongs here, open an issue or comment on the existing issue first.
+- Please do not remove or rename existing files without discussion.
+
+* Questions or suggestions
+
+Open an issue or comment on [[https://github.com/frgarabed/calendar/issues/1][issue #1]].
+
+Thank you for helping complete this collection.
