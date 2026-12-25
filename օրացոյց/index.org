@@ -1,6 +1,12 @@
 #+TITLE: ՕՐԱՑՈՅՑ
 
-* Contents
+** Table of Contents
+
+Daily orders of prayer from prominent monasteries of the Armenian Apostolic Church:
+- See of Cilica
+- See of Etchmiadzin
+- Patriarchate of Constantinople
+- Mekhitarian Brotherhood of San Lazaro
 
 |      | Անթիլիաս | Էջմիածին | Կ-պոլիս  | Վէնէտիկ |
 |------+-----------+----------+----------+----------|
@@ -38,10 +44,15 @@
 | 2026 | [[file:Անթիլիաս/2026.pdf][2026.pdf]]  | [[file:Էջմիածին/2026.pdf][2026.pdf]] |          |          |
 | 2027 |           | [[file:Էջմիածին/2027.pdf][2027.pdf]] |          |          |
 
-* Purpose
+** Purpose
 
 Data that can be used for back-testing and verification of models of
 the corpus of Armenian Church Books.
+
+** Wish
+
+That you would please commit the missing pieces to help fill out this
+repository.
 
 # Note: Der Haroutiun’s mind-blowing, earth-shattering, stupendous
 # work is not yet here cited, per his request. When it finally does go
