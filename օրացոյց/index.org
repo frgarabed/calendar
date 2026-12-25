@@ -1,5 +1,7 @@
 #+TITLE: ՕՐԱՑՈՅՑ
 
+* Contents
+
 |      | Անթիլիաս | Էջմիածին | Կ-պոլիս  | Վէնէտիկ |
 |------+-----------+----------+----------+----------|
 | 1793 |           |          |          | [[file:Վէնէտիկ/1793.pdf][1793.pdf]] |
@@ -35,3 +37,38 @@
 | 2025 | [[file:Անթիլիաս/2025.pdf][2025.pdf]]  | [[file:Էջմիածին/2025.pdf][2025.pdf]] |          |          |
 | 2026 | [[file:Անթիլիաս/2026.pdf][2026.pdf]]  | [[file:Էջմիածին/2026.pdf][2026.pdf]] |          |          |
 | 2027 |           | [[file:Էջմիածին/2027.pdf][2027.pdf]] |          |          |
+
+* Purpose
+
+To help Dr. Andy Ylitalo and Der Haroutiun Sabounjian with their
+projects digitizing and automating the entire corpus of Armenian
+Church Books.
+
+# Note: Der Haroutiun’s mind-blowing, earth-shattering, stupendous
+# work is not yet here cited, per his request. When it finally does go
+# public, just quit your job, sell your house, sell your clothes, and
+# go back to kindergarten, because everything you thought you knew you
+# did not know, and the world is going to start spinning on a slightly
+# different axis!
+
+** Armenian Lectionary
+
+- https://pypi.org/project/armenian-lectionary/
+
+- https://lectionary.andylitalo.com/readings (today)
+
+- https://lectionary.andylitalo.com/readings?date=2026-04-05 (any date from 1924 on)
+
+
+** Armenian Directorium
+
+- https://ocr.andylitalo.com
+
+- https://github.com/andylitalo/grabar-ocr/
+
+- https://github.com/andylitalo/grabar-ocr/blob/f039cfc2b5017c10e7d3c6e97e1282a0aab07880/corpus/book.grabar.draft.md
+
+- https://github.com/andylitalo/grabar-ocr/issues
+
+- https://github.com/andylitalo/grabar-ocr/pulls
+
