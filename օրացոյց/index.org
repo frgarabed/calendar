@@ -54,6 +54,10 @@ the corpus of Armenian Church Books.
 That you would please commit the missing pieces to help fill out this
 repository.
 
+** Relevant Links
+
+*** Armenian Church Companion (TBA)
+
 # Note: Der Haroutiun’s mind-blowing, earth-shattering, stupendous
 # work is not yet here cited, per his request. When it finally does go
 # public, just quit your job, sell your house, sell your clothes, and
@@ -61,7 +65,7 @@ repository.
 # did not know, and the world is going to start spinning on a slightly
 # different axis!
 
-** Armenian Lectionary
+*** Armenian Lectionary
 
 - https://pypi.org/project/armenian-lectionary/
 
@@ -70,7 +74,7 @@ repository.
 - https://lectionary.andylitalo.com/readings?date=2026-04-05 (any date from 1924 on)
 
 
-** Armenian Directorium
+*** Armenian Directorium
 
 - https://ocr.andylitalo.com
 
